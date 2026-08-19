@@ -13,9 +13,9 @@ int main(void)
     printf("Enter the value of n :");
     scanf("%d", &n);
 
-    n = (n+1)/2 ;
+    n = (n * (n + 1)) / 2;
 
-    printf("Sum of first n natural numbers")
+    printf("Sum of first n natural numbers: %d\n", n);
 
-    return (0);
+    return 0;
 }
