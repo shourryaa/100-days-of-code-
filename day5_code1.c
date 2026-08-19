@@ -1,6 +1,7 @@
 //WAP to caluclate SI and CI of given principal , rate , time
 #include <stdio.h>
 #include <stdlib.h>
+#include <math.h>
 
 int main(void)
 {
@@ -22,6 +23,6 @@ int main(void)
       printf("Simple interest is :%.2f",SI);
       printf("\nCompound interest is :%.2f",CI);
 
-
+            
     return (0);
 }
